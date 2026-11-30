@@ -1,0 +1,136 @@
+===========================================================================
+  NYSTAGMUS ANALYSIS  -  how to start it   (Windows)
+===========================================================================
+
+  This folder contains:
+
+    start-nystagmus.bat   the file that starts the program
+    program\              the program itself - do not open or move it
+    User Guide.pdf        the full instructions
+    READ ME FIRST.txt     this page
+
+  Keep the whole folder together. You can put it wherever you like -
+  your Desktop or your Documents folder are both fine - but do not take
+  files out of it.
+
+  You need Windows 10 or newer on a normal Intel or AMD computer, about
+  3 GB of free disk space, and an internet connection the first time
+  only.
+
+  (On a computer with an ARM processor, such as a Surface Pro X or a
+  Snapdragon laptop, the program cannot run: the libraries it needs are
+  not published for Windows on ARM. It will tell you so and stop.)
+
+
+---------------------------------------------------------------------------
+  STARTING IT
+---------------------------------------------------------------------------
+
+    1.  Double-click   start-nystagmus.bat
+
+    2.  Windows may show a blue box saying "Windows protected your PC".
+        This appears because the file came from the internet, not
+        because anything is wrong with it.
+
+        Click  "More info",  then  "Run anyway".
+
+        If you prefer, you can avoid the box entirely: right-click
+        start-nystagmus.bat, choose Properties, tick "Unblock" at the
+        bottom, and click OK. Then double-click it as normal.
+
+    3.  A black window opens and the program starts inside it.
+
+  Leave the black window open while you work - the program runs inside
+  it and reports its progress there. To stop, close the program's own
+  window.
+
+
+---------------------------------------------------------------------------
+  THE FIRST TIME TAKES 5 TO 15 MINUTES
+---------------------------------------------------------------------------
+
+  The first time you do this, the program installs what it needs. It
+  asks you to press a key to begin, then shows its progress.
+
+    - keep the computer connected to the internet and to power
+    - do not close the window, do not let the computer go to sleep
+    - when it says SETUP COMPLETE the program opens by itself
+
+  This happens only once. Afterwards it opens in a couple of seconds
+  and needs no internet.
+
+
+---------------------------------------------------------------------------
+  USING IT
+---------------------------------------------------------------------------
+
+  The window has four numbered steps, in order:
+
+    1. choose the recordings
+         "single files..."    pick one or several recordings
+                              (hold Ctrl to pick more than one)
+         "a whole folder..."  every video in a folder, sub-folders
+                              included
+
+       The program reads the frame rate of each recording by itself and
+       tells you if it is not 30 per second, which is what the tool was
+       built for. Read that list before going on.
+
+    2. track the eyes          the slow step
+    3. measure the velocity    quick
+    4. look at the results
+
+  Step 4 shows, for every recording, the eye position over time -
+  horizontal and vertical, both eyes - with the direction the program
+  chose highlighted. If it got the direction wrong, or found none, you
+  can choose the right one yourself and have the velocity measured
+  again on that axis.
+
+  The results are written next to your recordings:
+
+    SPV.csv                  the velocities
+    nystagmus_analysis.csv   the directions
+    traces\                  the eye position pictures
+    spv_plots\               how each velocity was measured
+    tracked\                 your videos with the tracking drawn on
+
+  Before you record a patient, please read Part 2 of the User Guide.
+  Recording quality decides everything: whole face towards the camera,
+  good light, camera held still, no zooming, at least 15 seconds, and
+  30 frames per second.
+
+
+---------------------------------------------------------------------------
+  IF SOMETHING GOES WRONG
+---------------------------------------------------------------------------
+
+  The window closes immediately, or flashes
+      Do not double-click from inside the zip file. Unzip the folder
+      first (right-click the zip, "Extract All..."), then double-click
+      the .bat inside the unzipped folder.
+
+  "cannot find its 'program' folder"
+      start-nystagmus.bat has been separated from the program folder.
+      Put them back together in the same folder.
+
+  The setup stops with a message about the network
+      The computer lost its connection, or the hospital network is
+      blocking the download. Try again on another network - a phone
+      hotspot works well.
+
+  "This computer has an ARM processor"
+      The program cannot run on Windows on ARM. Use a normal Intel or
+      AMD PC, or a Mac.
+
+  Anything else
+      Part 6 of the User Guide is a troubleshooting list, and Parts
+      5.4 and 5.5 explain how to check a result by eye.
+
+      A record of every run is kept in
+      %LOCALAPPDATA%\NystagmusAnalysis\nystagmus.log
+      Send that file to whoever gave you this program.
+
+  This is a research tool. It has not been validated as a medical
+  device and must not be used on its own to make a clinical decision.
+
+===========================================================================

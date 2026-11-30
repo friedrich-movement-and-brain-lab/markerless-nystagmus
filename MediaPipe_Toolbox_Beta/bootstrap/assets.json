@@ -1,0 +1,35 @@
+{
+  "_comment": [
+    "The large files this tool needs but does not keep in the repository.",
+    "They are downloaded on first run and checked against the digests below;",
+    "a file whose digest does not match is deleted and the install stops.",
+    "",
+    "This file is the single source of truth. After editing it, run",
+    "    python bootstrap/sync_assets.py",
+    "to regenerate the shell fragments the launchers read, and",
+    "    python bootstrap/check_assets.py",
+    "to confirm the three stay in step."
+  ],
+
+  "uv": {
+    "version": "0.13.10",
+    "why": "Installs a private Python and the analysis libraries. Needed before any Python exists, so the launchers fetch it themselves.",
+    "base_url": "https://github.com/astral-sh/uv/releases/download/0.13.10",
+    "platforms": {
+      "uv-aarch64-apple-darwin.tar.gz": "e419bf07533bdbf48795fc793601c834dd79db57a8c49ce8e25cfe3a8639958d",
+      "uv-x86_64-apple-darwin.tar.gz": "153e03197588204c04fc4c81cc4bafbfa4280222a385e4ee36a87aeec0ae63b4",
+      "uv-x86_64-pc-windows-msvc.zip": "297b3881fe1adfb922becc2c1613202abb41dc83ea5ff43d472aa087ca1f8683",
+      "uv-aarch64-pc-windows-msvc.zip": "f223bcd3fa010174ffeeb885cc1d5334bb81388640c65baa5b8b42b47017337e"
+    },
+    "digests_verified_against": "the .sha256 sidecar published beside each asset"
+  },
+
+  "model": {
+    "name": "face_landmarker.task",
+    "why": "The MediaPipe face mesh with iris refinement. Every landmark the tool measures comes from it.",
+    "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+    "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+    "bytes": 3758596,
+    "digests_verified_against": "the copy this tool was developed and validated with, which is what the digest pins: if the published model is ever replaced, the install stops rather than silently measuring with a different model"
+  }
+}

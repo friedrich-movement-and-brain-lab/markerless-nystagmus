@@ -1,0 +1,37 @@
+# downloaded on first run, pinned and verified by bootstrap/assets.json.
+# 74 MB of binaries that would otherwise be carried by every clone.
+face_landmarker.task
+vendor/
+
+# build output
+dist/
+*.zip
+
+# the program's own output, if anyone analyses videos inside the checkout
+SPV.csv
+nystagmus_analysis.csv
+traces/
+tracked/
+translated/
+spv_plots/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# editors and systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# videos: never commit patient recordings
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.avi
+*.mkv
